@@ -1,0 +1,17 @@
+import type { Metadata } from 'next'
+import Link from 'next/link'
+import { SiteShell } from '@/components/site-shell'
+import { seoMeta, breadcrumbLd } from '@/lib/seo'
+import { pageSeo } from '@/lib/seo-data'
+export const metadata:Metadata=seoMeta({title:pageSeo['how-we-choose'].title,description:pageSeo['how-we-choose'].description,path:'/how-we-choose'})
+export default function Page(){return <SiteShell>
+<script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbLd([{name:'Home',path:'/'},{name:'How We Choose',path:'/how-we-choose'}]))}}/>
+<article className="page-wrap"><p className="breadcrumb"><Link href="/">Home</Link> / How We Choose</p><p className="eyebrow">GOODKIND METHOD · UPDATED DECEMBER 2026</p><h1>How We Choose Korean Skincare Picks</h1>
+<p className="disclosure-note">As an Amazon Associate I earn from qualifying purchases. Picks are research-based, not hands-on lab tests, and commission does not change their order.</p>
+<h2>Demand first, in the open</h2><p>Every find starts with evidence that USA and UK shoppers actually want it: Amazon bestseller rankings and bought-in-past-month demand signals, review volume, Korean retail awards such as the Olive Young Awards, and Pinterest and Google search trends for terms like toner pads, collagen mask, PDRN serum and under eye patches. Products are listed in demand order, highest first, so the homepage answers “what is everyone buying?” before anything else.</p>
+<h2>Verified listing, matching photo</h2><p>A product only appears when its exact Amazon listing can be verified and its photo matches the named product and pack. No dummy products, no repeated images, no search-result links. Each product page links to that exact listing with our affiliate tag, and because Amazon prices change, we never print a manual price — the button checks the live price, size, shade and seller on Amazon.</p>
+<h2>Fit for a real routine</h2><p>Demand alone is not enough. Each pick must fill a clear routine step — cleanse, tone, treat, seal, protect, or a defined makeup, hair or body care job — and each product page says why you would buy it, who it fits, who should skip it, and how to use it. Category pages explain how to choose within that step, and our <Link className="text-link" href="/shop-by-skin-type">shop by skin type page</Link> shows only finds related to dry, oily, combination or sensitive skin.</p>
+<h2>Honest limits</h2><p>We do not claim hands-on testing, lab results or medical benefits, and we do not invent author credentials. Skincare content here is cosmetic information: patch test actives, introduce one product at a time, and see a pharmacist, GP or dermatologist for persistent skin problems. USA and UK listings can differ in label, SPF rating, shade and size, so the listing you order from is always the final check.</p>
+<h2>How pages stay current</h2><p>Demand signals move, so rankings and guides are reviewed and updated, with the update month shown on guide pages. If a listing disappears, a photo stops matching or a better-verified option replaces a pick, the page changes rather than quietly keeping a stale recommendation. Spotted something wrong? Use the <Link className="text-link" href="/contact">contact page</Link> with the product name.</p>
+<p><Link className="text-link" href="/guides/korean-skincare-routine">Korean skincare routine guide →</Link> · <Link className="text-link" href="/guides/ingredient-guide">Ingredient guide →</Link> · <Link className="text-link" href="/faq">FAQ →</Link></p>
+</article></SiteShell>}
