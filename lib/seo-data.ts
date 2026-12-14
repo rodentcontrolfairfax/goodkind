@@ -174,7 +174,7 @@ export const productSeo:Record<string,{title:string;description:string}>={
  },
  "cosrx-low-ph-good-morning-gel-cleanser-150-ml": {
   "title": "Cosrx Low pH Good Morning Gel Cleanser 150 | Goodkind",
-  "description": "Cosrx Low pH Good Morning Gel Cleanser 150 ml \u2014 a high-demand toners & cleansers find for USA and UK shoppers. Routine fit, patch-test notes, pros and."
+  "description": "Cosrx Low pH Good Morning Gel Cleanser 150 ml \u2014 a high-demand toners & cleansers find for USA and UK shoppers. Routine fit, patch-test notes, pros."
  },
  "tirtir-milk-skin-rice-toner-150-ml": {
   "title": "Tirtir Milk Skin Rice Toner 150 ml Guide | Goodkind",
@@ -190,7 +190,7 @@ export const productSeo:Record<string,{title:string;description:string}>={
  },
  "summer-fridays-lip-butter-balm-vanilla": {
   "title": "Summer Fridays Lip Butter Balm Vanilla Guide | Goodkind",
-  "description": "Summer Fridays Lip Butter Balm Vanilla \u2014 a high-demand eye & lip care find for USA and UK shoppers. Routine fit, patch-test notes, pros and cons, live."
+  "description": "Summer Fridays Lip Butter Balm Vanilla \u2014 a high-demand eye & lip care find for USA and UK shoppers. Routine fit, patch-test notes, pros and cons."
  },
  "eltamd-uv-clear-untinted-face-sunscreen-spf-46": {
   "title": "EltaMD UV Clear Untinted Face Sunscreen SPF | Goodkind",
@@ -287,7 +287,7 @@ export const productSeo:Record<string,{title:string;description:string}>={
 }
 export const categorySeo:Record<string,{title:string;description:string}>={
  "Toner Pads": {
-  "title": "Best Korean Toner Pads for Pores & Texture | Goodkind",
+  "title": "Best Korean Toner Pads for Pores and Glow | Goodkind",
   "description": "Researched Korean toner pads for pores, texture and oily or sensitive skin, in demand order with routine notes for USA and UK glass skin routines."
  },
  "Masks": {
@@ -364,14 +364,14 @@ export const guideSeo:Record<string,{title:string;description:string}>={
 export const pageSeo:Record<string,{title:string;description:string}>={
  "home": {
   "title": "Korean Skincare Routine & Glass Skin | Goodkind",
-  "description": "Build a simple Korean skincare routine for dry, oily or sensitive skin: toner pads, collagen masks, PDRN serum and barrier creams for USA & UK shoppers."
+  "description": "Build a simple Korean skincare routine for dry, oily or sensitive skin: toner pads, collagen masks, PDRN serum and barrier creams for USA and UK."
  },
  "about": {
   "title": "About Goodkind: Korean Skincare Finds | Goodkind",
   "description": "Goodkind is a researched edit of Korean glass skin finds for USA and UK shoppers, ranking real high-demand products with honest notes. Live price checks."
  },
  "contact": {
-  "title": "Contact Goodkind: Questions & Corrections | Goodkind",
+  "title": "Contact Goodkind: Questions and Help | Goodkind",
   "description": "Questions about a product pick, a broken link or a correction? Contact the Goodkind edit team with the product name so we can check it quickly today."
  },
  "privacy": {

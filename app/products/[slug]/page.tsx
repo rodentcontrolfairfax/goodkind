@@ -31,7 +31,9 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
     <p className="breadcrumb"><Link href="/">Home</Link> / <Link href={`/category/${categorySlug(p.category)}`}>{p.category}</Link> / {p.name}</p>
     <p className="eyebrow">{p.category.toUpperCase()} · {p.brand.toUpperCase()}</p>
     <h1>{p.name}</h1>
+    <p><strong>{p.bestFor}?</strong> This is the {p.category.toLowerCase()} find USA and UK shoppers keep choosing for “{p.keyword}” — here is exactly who it suits, how it compares, and why it earns its place before you spend anything.</p>
     <p><strong>Best for:</strong> {p.bestFor}.</p>
+    <p><strong>Our verdict:</strong> Choose {p.name} if your main goal is {p.bestFor.toLowerCase()}. If your goal is different, compare the two finds below first — the right pick is the one that matches your skin, not the most famous name.</p>
     <p>{p.description}</p>
     <p className="disclosure-note">As an Amazon Associate I earn from qualifying purchases. Research-based pick, not a hands-on lab test.</p>
     <h2>Why buy this — the benefit</h2>
@@ -44,6 +46,14 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
     <p>{step[p.category]} Introduce one new product at a time and give your routine a few consistent weeks before judging it — changing everything at once makes it impossible to tell what is helping or irritating your skin.</p>
     <h2>Honest pros and cons</h2>
     <p><strong>Pros:</strong> real, in-demand {p.brand} product with an exact Amazon listing; easy to fit into a USA or UK routine, and simple to reorder when you run out. <strong>Cons:</strong> shades, sizes and sellers can differ between US and UK listings, so confirm the exact option before ordering. Popular products also attract copycat listings, so check the brand name and seller carefully.</p>
+    <h2>Compare before you choose</h2>
+    <table className="compare-table"><thead><tr><th>Find</th><th>Best for</th><th>Why choose it</th></tr></thead><tbody>
+     <tr><td><strong>{p.name}</strong></td><td>{p.bestFor}</td><td>Our pick here: strongest match if your goal is {p.bestFor.toLowerCase()}, with an exact Amazon listing.</td></tr>
+     {alts.slice(0,2).map(a=><tr key={a.slug}><td><Link className="text-link" href={`/products/${a.slug}`}>{a.name}</Link></td><td>{a.bestFor}</td><td>Choose this instead if {a.bestFor.toLowerCase()} fits you better.</td></tr>)}
+    </tbody></table>
+    <p><strong>Why this one is better for you:</strong> only if it matches your goal above{alts[0]&&alts[1] ? <> — unlike {alts[0].name} ({alts[0].bestFor.toLowerCase()}) or {alts[1].name} ({alts[1].bestFor.toLowerCase()}), this is the pick when {p.bestFor.toLowerCase()} is what you need</> : null}. A product is not better because it is viral — it is better when its best-for matches your skin, your routine step is missing, and you will actually use it consistently.</p>
+    <h2>Why buy on Amazon</h2>
+    <p>The button goes to the exact {p.brand} listing, not a search page, so you see the real pack size, shade or count, the seller name, delivery options for your USA or UK address, and the live price before you decide. Prices change often, which is why we never print a manual price here.</p>
     <h2>Before you order — checklist</h2>
     <ul>
      <li>Confirm the exact pack size, shade or count on the Amazon listing.</li>
@@ -52,6 +62,14 @@ export default async function Page({params}:{params:Promise<{slug:string}>}){
      <li>Read the ingredient list if your skin is sensitive or allergy-prone.</li>
      <li>Prices change on Amazon, so we never print a manual price here — tap the button for the live price.</li>
     </ul>
+    <h2>USA & UK buyer notes</h2>
+    <p><strong>UK shoppers:</strong> check UK delivery, the £ price and the UK label on the listing before ordering — opened cosmetics usually cannot be returned in the UK, so shade, size and ingredients matter. Think cost-per-use: a product you finish is better value than a viral one you quit.</p>
+    <p><strong>USA shoppers:</strong> confirm the seller is the brand store or Amazon, and check the exact pack or shade; very cheap third-party listings of viral products are a counterfeit risk.</p>
+    {p.category==='Sunscreen'&&<p><strong>Sunscreen label check:</strong> US and UK/Korean formulas and SPF labels can differ. Trust only the SPF shown on your own country listing.</p>}
+    {p.category==='Makeup'&&<p><strong>Shade check:</strong> confirm your shade and undertone on the listing first. Korean cushion shades run light for some skin tones, and shade mismatch is the main reason for makeup returns.</p>}
+    {/pdrn/i.test(p.name+p.keyword)&&<p><strong>Honest PDRN note:</strong> PDRN is trending for glow and hydration routines, but topical evidence is still emerging. Treat it as a hydrating routine step, not a medical repair treatment.</p>}
+    {/retinal|retinol/i.test(p.name+p.keyword)&&<p><strong>Retinal caution:</strong> start slowly at night, patch test, use sunscreen every morning, do not layer strong exfoliants at first, and avoid retinoids if pregnant unless a clinician advises otherwise.</p>}
+    {/niacinamide 10/i.test(p.name)&&<p><strong>Strength note:</strong> 10% niacinamide is strong; sensitive skin may prefer a lower strength or fewer uses per week.</p>}
     <h2>Common questions</h2>
     <p><strong>Is the price shown here?</strong> No. Amazon prices change, so tap the button to see the live price. <strong>Is this tested by Goodkind?</strong> Picks are research-based from demand, rankings and reviews, not hands-on lab tests, and nothing here is medical advice. <strong>How fast will I see a difference?</strong> Cosmetic products need consistent use; most routines need several weeks, and sunscreen every morning protects the progress you make.</p>
     <p className="disclosure-note">As an Amazon Associate I earn from qualifying purchases.</p>
