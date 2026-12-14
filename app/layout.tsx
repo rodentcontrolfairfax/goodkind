@@ -15,6 +15,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   openGraph: { siteName: 'Goodkind', locale: 'en_US', type: 'website' },
   twitter: { card: 'summary_large_image' },
+  verification: { google: 'cp7d4AF5us_1Ru6qIk8_9NGDRR6g-okXZM_R5NmNQ3Y' },
   other: process.env.NEXT_PUBLIC_PINTEREST_VERIFY ? { 'p:domain_verify': process.env.NEXT_PUBLIC_PINTEREST_VERIFY } : {},
   icons: {
     icon: [
