@@ -7,6 +7,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  async redirects() {
+    return [{ source: '/products/romandnd-glasting-melting-balm-06-kaya-fig', destination: '/products/romand-glasting-melting-balm-06-kaya-fig', permanent: true }]
+  },
   async headers() {
     return [
       {

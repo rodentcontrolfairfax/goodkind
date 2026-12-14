@@ -7,7 +7,7 @@ export const metadata: Metadata = seoMeta({
   title: pageSeo.home.title,
   description: pageSeo.home.description,
   path: '/',
-  image: '/images/products/B09V7Z4TJG.jpg',
+  image: '/images/products/B09V7Z4TJG.webp',
 })
 
 const jsonLd = [

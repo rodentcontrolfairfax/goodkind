@@ -10,7 +10,7 @@ const notes:Record<string,string>={'korean-skincare-routine':'Morning and evenin
 export default function Page(){return <SiteShell>
 <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(breadcrumbLd([{name:'Home',path:'/'},{name:'Korean Skincare Guides',path:'/guides'}]))}}/>
 <article className="page-wrap"><p className="breadcrumb"><Link href="/">Home</Link> / Guides</p><p className="eyebrow">GOODKIND GUIDES · UPDATED DECEMBER 2026</p><h1>Korean Skincare Guides</h1>
-<p>Start here if you are choosing, not just shopping. Each guide answers one real USA and UK search — routine order, toner pads, barrier repair, ingredients, gifts — then links to the category and product pages that match it, so you can compare only related finds. As an Amazon Associate I earn from qualifying purchases; picks are research-based, not hands-on lab tests.</p>
+<p>Start here if you are choosing, not just shopping. Each guide answers one real USA search — routine order, toner pads, barrier repair, ingredients, gifts — then links to the category and product pages that match it, so you can compare only related finds. As an Amazon Associate I earn from qualifying purchases; picks are research-based, not hands-on lab tests.</p>
 {guides.map(g=><div key={g.slug}><h2><Link className="text-link" href={`/guides/${g.slug}`}>{g.title} →</Link></h2><p>{notes[g.slug]||g.desc}</p></div>)}
 <h2>Shop by category</h2>
 <p>{categories.filter(c=>c!=='All finds').map(c=><span key={c}><Link className="text-link" href={`/category/${categorySlug(c)}`}>{c}</Link>{' · '}</span>)}</p>

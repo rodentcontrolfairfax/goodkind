@@ -9,12 +9,13 @@ const geistSans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' })
 const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' })
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://goodkind.example.com'),
-  title: 'Korean Skincare Routine & Glass Skin | Goodkind',
-  description: 'Build a simple Korean skincare routine for dry, oily or sensitive skin: toner pads, collagen masks, PDRN serum and barrier creams for USA & UK shoppers.',
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://goodkind-2e5x.vercel.app'),
+  title: 'Korean Skincare Routine and Glass Skin | Goodkind',
+  description: 'Build a simple Korean skincare routine for dry, oily or sensitive skin: toner pads, collagen masks, PDRN serum and barrier creams for USA shoppers. Check live prices.',
   robots: { index: true, follow: true },
   openGraph: { siteName: 'Goodkind', locale: 'en_US', type: 'website' },
   twitter: { card: 'summary_large_image' },
+  other: process.env.NEXT_PUBLIC_PINTEREST_VERIFY ? { 'p:domain_verify': process.env.NEXT_PUBLIC_PINTEREST_VERIFY } : {},
   icons: {
     icon: [
       {
@@ -43,7 +44,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} bg-background`}>
       <body className="antialiased">
-        <ScrollToTop /><Providers>{children}</Providers>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify([{'@context':'https://schema.org','@type':'Organization',name:'Goodkind',url:process.env.NEXT_PUBLIC_SITE_URL||'https://goodkind-2e5x.vercel.app'},{'@context':'https://schema.org','@type':'WebSite',name:'Goodkind',url:process.env.NEXT_PUBLIC_SITE_URL||'https://goodkind-2e5x.vercel.app',inLanguage:'en-US'}])}}/><ScrollToTop /><Providers>{children}</Providers>
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

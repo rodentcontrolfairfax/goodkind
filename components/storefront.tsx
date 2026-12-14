@@ -21,7 +21,7 @@ export function Storefront() {
 
   return (
     <main className="storefront">
-      <div className="affiliate-strip">Korean skincare finds for USA & UK routines <span aria-hidden="true">·</span> Some links may earn us a small commission</div>
+      <div className="affiliate-strip">Korean skincare finds for USA routines <span aria-hidden="true">·</span> Some links may earn us a small commission</div>
       <header className="store-header">
         <Link className="wordmark" href="/" aria-label="Goodkind home"><span className="wordmark-mark">g.</span><span>goodkind<span className="wordmark-dot">.</span></span></Link>
         <nav className="store-nav" aria-label="Main navigation">
@@ -38,22 +38,22 @@ export function Storefront() {
         <div className="hero-copy">
           <div className="eyebrow"><Sparkles size={14} aria-hidden="true"/> Glass skin & Korean skincare finds</div>
           <h1>Korean skincare routine,<br/><em>already found.</em></h1>
-          <p>Dry winter skin, visible pores or dullness? Build a simple Korean skincare routine with researched, high-demand picks — toner pads, collagen masks, PDRN serum and barrier creams for USA and UK shoppers, in demand order.</p>
+          <p>Dry winter skin, visible pores or dullness? Build a simple Korean skincare routine with researched, picks — toner pads, collagen masks, PDRN serum and barrier creams for USA shoppers, from researched listings.</p>
           <a className="button button-dark" href="#shop">View Products <ArrowRight size={16} aria-hidden="true"/></a>
-          <div className="hero-note"><span className="note-star">✳</span><span>Only real, high-demand finds we&apos;d send to a friend.</span></div>
+          <div className="hero-note"><span className="note-star">✳</span><span>Only real, finds we&apos;d send to a friend.</span></div>
         </div>
         <div className="hero-art" aria-label="A selection of Korean skincare finds">
-          <div className="hero-image-main"><img src="/images/hero-anua-niacinamide.png" alt="Anua Niacinamide 10 TXA 4 Serum for Korean glass skin routine" /></div>
-          <div className="hero-image-small"><img src="/images/hero-medicube-pdrn.png" alt="Medicube PDRN Pink Peptide Serum for Korean glass skin routine" /></div>
-          <div className="hero-sticker"><span>THE</span><strong>glass skin<br/>edit</strong><span>BEST SELLERS</span></div>
-          <div className="hero-caption">Start with the best sellers <span>↗</span></div>
+          <div className="hero-image-main"><img width={900} height={900} src="/images/hero-anua-niacinamide.webp" alt="Anua Niacinamide 10 TXA 4 Serum for Korean glass skin routine" /></div>
+          <div className="hero-image-small"><img width={900} height={900} loading="lazy" src="/images/hero-medicube-pdrn.webp" alt="Medicube PDRN Pink Peptide Serum for Korean glass skin routine" /></div>
+          <div className="hero-sticker"><span>THE</span><strong>glass skin<br/>edit</strong><span>GOODKIND PICKS</span></div>
+          <div className="hero-caption">Start with the popular finds <span>↗</span></div>
         </div>
       </section>
 
       <section className="shop-section" id="shop">
         <div className="section-heading">
           <div><p className="eyebrow">THE GOODKIND EDIT</p><h2>Worth a closer look<span>.</span></h2></div>
-          <p className="section-side-note">Real products, demand order, no dummy finds.</p>
+          <p className="section-side-note">Real products, researched order, no dummy finds.</p>
         </div>
         <div className="shop-toolbar">
           <div className="category-tabs" role="group" aria-label="Filter by category">
@@ -64,7 +64,7 @@ export function Storefront() {
         {visibleProducts.length ? <div className="product-grid">
           {visibleProducts.map((product, index) => <article className="product-card" key={product.id}>
             <Link className="product-image" href={`/products/${product.slug}`} aria-label={`View ${product.name}`}>
-              <img src={product.image} alt={product.name} loading={index > 1 ? 'lazy' : 'eager'} />
+              <img width={800} height={800} src={product.image} alt={product.name} loading={index > 1 ? 'lazy' : 'eager'} />
               {product.featured && <span className="product-tag">GOODKIND PICK</span>}
               <span className="product-image-arrow"><ArrowUpRight size={17} aria-hidden="true"/></span>
             </Link>
@@ -78,10 +78,10 @@ export function Storefront() {
       </section>
 
       {feature && <section className="feature-banner" id="about">
-        <div className="feature-image"><img src="/images/products/B0DBF65JYY.jpg" alt="Medicube PDRN Pink Peptide Serum" loading="lazy" /></div>
+        <div className="feature-image"><img width={800} height={800} src="/images/products/B0DBF65JYY.webp" alt="Medicube PDRN Pink Peptide Serum" loading="lazy" /></div>
         <div className="feature-copy"><p className="eyebrow">A NOTE FROM GOODKIND</p><h2>Less noise.<br/><em>More good.</em></h2><p>We believe a good routine does not need ten random products. Start with one right step, patch test, and stay consistent for four weeks.</p><Link href="/guides/glass-skin-routine" className="text-link">Build your glass skin routine <ArrowRight size={15} aria-hidden="true"/></Link></div>
       </section>}
-      <footer className="store-footer"><Link className="wordmark" href="/"><span className="wordmark-mark">g.</span><span>goodkind<span className="wordmark-dot">.</span></span></Link><p>Korean glass skin finds for USA & UK shoppers.</p><p className="disclosure">As an Amazon Associate I earn from qualifying purchases.</p><nav className="footer-links"><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href="/privacy">Privacy</Link><Link href="/affiliate-disclosure">Affiliate Disclosure</Link><Link href="/faq">FAQ</Link><Link href="/terms">Terms</Link><Link href="/how-we-choose">How We Choose</Link><Link href="/guides">Guides</Link><Link href="/shop-by-skin-type">Shop by Skin Type</Link></nav><span className="footer-year">© 2026 GOODKIND</span></footer>
+      <footer className="store-footer"><Link className="wordmark" href="/"><span className="wordmark-mark">g.</span><span>goodkind<span className="wordmark-dot">.</span></span></Link><p>Korean glass skin finds for USA shoppers.</p><p className="disclosure">As an Amazon Associate I earn from qualifying purchases.</p><nav className="footer-links"><Link href="/about">About</Link><Link href="/contact">Contact</Link><Link href="/privacy">Privacy</Link><Link href="/affiliate-disclosure">Affiliate Disclosure</Link><Link href="/faq">FAQ</Link><Link href="/terms">Terms</Link><Link href="/how-we-choose">How We Choose</Link><Link href="/guides">Guides</Link><Link href="/shop-by-skin-type">Shop by Skin Type</Link></nav><span className="footer-year">© 2026 GOODKIND</span></footer>
     </main>
   )
 }

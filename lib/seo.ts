@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://goodkind.example.com').replace(/\/$/, '')
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://goodkind-2e5x.vercel.app').replace(/\/$/, '')
 
 export function seoMeta(opts: {
   title: string
@@ -10,7 +10,7 @@ export function seoMeta(opts: {
   type?: 'website' | 'article'
 }): Metadata {
   const url = siteUrl + opts.path
-  const image = opts.image ? siteUrl + opts.image : siteUrl + '/images/products/B09V7Z4TJG.jpg'
+  const image = opts.image ? siteUrl + opts.image : siteUrl + '/images/products/B09V7Z4TJG.webp'
   return {
     title: opts.title,
     description: opts.description,
